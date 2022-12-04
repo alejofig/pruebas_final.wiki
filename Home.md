@@ -13,4 +13,3 @@ Welcome to the pruebas_final wiki!
 | Pruebas de validación de datos| [Link](https://github.com/alejofig/pruebas_final/tree/main/validacion_datos) |
 
 
-Retrospectiva DAKI 
