@@ -1,5 +1,10 @@
 Welcome to the pruebas_final wiki!
 
+FORMATO DE ESTRATEGIA: 
+[Estrategia de pruebas final.pdf](https://github.com/alejofig/pruebas_final/files/10150052/Estrategia.de.pruebas.final.pdf)
+
+LINK VIDEO DE ESTRATEGIA: https://drive.google.com/file/d/1GvsmCGyXxvGE20DhErUnWODMvivuEzhp/view
+
 # Estrategias usadas
 
 
