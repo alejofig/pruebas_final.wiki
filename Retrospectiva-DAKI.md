@@ -4,6 +4,7 @@
 
 <table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr>
 <tr><td><strong>Establecer planeación semanal el día 1 de la semana</strong>&nbsp;</td><td><strong>Para distribuir mejor la carga diaria de tareas y atención de dudas más oportuna</strong>&nbsp;</td><td><strong>Establecer las tareas de la semana el dia Lunes y plan de trabajo</strong>&nbsp;</td></tr>
+<tr><td><strong>Revisar que el trabajo este completo antes de enviar</strong>&nbsp;</td><td><strong>Para evitar sorpresas a la hora de la calificación</strong>&nbsp;</td><td><strong>Antes de enviar el trabajo revisar que se cumplan todos los criterios de la rubrica de evaluación</strong>&nbsp;</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr>
