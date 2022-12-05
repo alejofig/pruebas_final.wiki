@@ -1,5 +1,7 @@
 Welcome to the pruebas_final wiki!
 
+**Retrospectiva DAKI:** [Link](https://github.com/alejofig/pruebas_final/wiki/Retrospectiva-DAKI)
+
 FORMATO DE ESTRATEGIA: 
 [Estrategia de pruebas final.pdf](https://github.com/alejofig/pruebas_final/files/10150052/Estrategia.de.pruebas.final.pdf)
 
@@ -18,4 +20,3 @@ LINK VIDEO DE ESTRATEGIA: https://drive.google.com/file/d/1GvsmCGyXxvGE20DhErUnW
 | Pruebas de validación de datos| [Link](https://github.com/alejofig/pruebas_final/tree/main/validacion_datos) |
 
 
-**Retrospectiva DAKI:** [Link](https://github.com/alejofig/pruebas_final/wiki/Retrospectiva-DAKI)
